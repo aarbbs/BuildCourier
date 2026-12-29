@@ -1,0 +1,6 @@
+name = "DeskTwill"
+include = ["Cargo.toml", "Cargo.lock", "build.rs", "build.ps1", "rust-toolchain.toml", "src/**", "assets/**", "scripts/**", "market/**"]
+
+[tasks.build]
+command = ["powershell.exe", "-NoLogo", "-NonInteractive", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "build.ps1"]
+artifacts = ["dist/DeskTwill.exe", "target/release/desktwill.exe"]

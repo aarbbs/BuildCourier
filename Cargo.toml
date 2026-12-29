@@ -1,0 +1,27 @@
+[package]
+name = "buildcourier"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/aarbbs/BuildCourier"
+rust-version = "1.101"
+description = "Run trusted build tasks on a Windows workstation over SSH with live progress and verified artifact delivery"
+categories = ["command-line-utilities", "development-tools::build-utils"]
+keywords = ["build", "remote", "windows", "ssh", "lan"]
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+globset = "0.4"
+ignore = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+tempfile = "3"
+tiny_http = "0.12"
+toml = "1"
+getrandom = "0.4"
+
+[profile.release]
+strip = "symbols"
+opt-level = 3

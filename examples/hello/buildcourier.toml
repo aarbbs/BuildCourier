@@ -1,0 +1,11 @@
+name = "CourierHello"
+include = ["Hello.cs", "build.ps1"]
+
+[tasks.build]
+command = ["powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-File", "build.ps1"]
+artifacts = ["out/Hello.dll"]
+timeout = 60
+
+[tasks.check]
+command = ["powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-File", "build.ps1", "-Check"]
+timeout = 60

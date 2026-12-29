@@ -1,0 +1,17 @@
+/target/
+/dist/
+/.local/
+.buildcourier/
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.sqlite*
+*.exe
+*.pdb
+*.zip
+*.bak
+Thumbs.db
+.DS_Store

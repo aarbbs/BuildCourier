@@ -1,0 +1,12 @@
+name = "web-app"
+include = ["package.json", "package-lock.json", "src/**", "public/**", "*.config.*", "tsconfig*.json", "index.html", "tests/**"]
+
+[tasks.install]
+command = ["cmd.exe", "/d", "/c", "npm ci"]
+
+[tasks.build]
+command = ["cmd.exe", "/d", "/c", "npm run build"]
+artifacts = ["dist/**"]
+
+[tasks.check]
+command = ["cmd.exe", "/d", "/c", "npm test"]

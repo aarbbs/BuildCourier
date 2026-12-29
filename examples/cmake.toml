@@ -1,0 +1,9 @@
+name = "cpp-sample"
+include = ["CMakeLists.txt", "cmake/**", "src/**", "include/**", "tests/**"]
+
+[tasks.build]
+command = ["cmd.exe", "/d", "/c", "cmake -S . -B out && cmake --build out --config Release --parallel"]
+artifacts = ["out/Release/*.exe"]
+
+[tasks.check]
+command = ["ctest", "--test-dir", "out", "-C", "Release", "--output-on-failure"]

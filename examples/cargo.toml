@@ -1,0 +1,9 @@
+name = "my-app"
+include = ["Cargo.toml", "Cargo.lock", "rust-toolchain.toml", "build.rs", "src/**", "tests/**", "benches/**", "examples/**", "assets/**"]
+
+[tasks.build]
+command = ["cargo", "build", "--release", "--locked"]
+artifacts = ["target/release/*.exe"]
+
+[tasks.check]
+command = ["cargo", "test", "--locked"]
